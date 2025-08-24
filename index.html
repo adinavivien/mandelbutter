@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Mandelbutter – Health Compass</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      max-width: 400px;
+      width: 100%;
+    }
+    .product-img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    .smiley {
+      font-size: 60px;
+      text-align: center;
+      margin: 10px 0;
+    }
+    h1 {
+      font-size: 20px;
+      text-align: center;
+      margin: 10px 0;
+    }
+    p {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .info {
+      margin-bottom: 15px;
+    }
+    .label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .bar {
+      height: 10px;
+      border-radius: 5px;
+      background: #eee;
+      overflow: hidden;
+      margin-bottom: 5px;
+    }
+    .bar-fill {
+      height: 100%;
+    }
+    .green { background: #4caf50; }
+    .yellow { background: #ff9800; }
+    .red { background: #f44336; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Beispielbild ersetzen -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Almond_butter.jpg" alt="Mandelbutter" class="product-img">
+    <div class="smiley">🙂</div>
+    <h1>Mandelbutter</h1>
+    <p>Dieses Produkt ist gesund und nachhaltig.</p>
+
+    <div class="info">
+      <div class="label">Fett</div>
+      <div class="bar"><div class="bar-fill red" style="width:90%;"></div></div>
+      <small>Sehr hoch, aber gesunde Fette</small>
+    </div>
+
+    <div class="info">
+      <div class="label">Zucker</div>
+      <div class="bar"><div class="bar-fill green" style="width:10%;"></div></div>
+      <small>Niedriger Zuckergehalt</small>
+    </div>
+
+    <div class="info">
+      <div class="label">CO₂ Impact</div>
+      <div class="bar"><div class="bar-fill yellow" style="width:50%;"></div></div>
+      <small>Mittel – Anbau braucht viel Wasser</small>
+    </div>
+
+    <div class="info">
+      <div class="label">Verarbeitung</div>
+      <div class="bar"><div class="bar-fill green" style="width:20%;"></div></div>
+      <small>Kaum verarbeitet</small>
+    </div>
+  </div>
+</body>
+</html>
